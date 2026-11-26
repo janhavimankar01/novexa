@@ -595,6 +595,17 @@ h1, h2, h3 {
 .about-section .tagline {
     color: #D9A8FF;
 }
+/* Make input placeholder text dark and visible */
+input::placeholder {
+    color: #222222 !important;
+    opacity: 1 !important;
+    font-weight: 500;
+}
+
+label {
+    color: #222222 !important;
+}
+
 /* Make login and signup labels dark */
 label {
     color: #222222 !important;
