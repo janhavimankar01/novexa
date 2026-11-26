@@ -1,0 +1,597 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100d19;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #171222;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo span:last-child {
+    color: #bd91ff;
+}
+
+.logo-icon {
+    margin-right: 7px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ddd3ec;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c49bff;
+}
+
+.nav-button, .primary-btn {
+    background: #a36be8;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 570px;
+    padding: 90px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background:
+        radial-gradient(circle at 80% 40%,
+        #49316b 0%, #241936 35%, #100d19 75%);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #c59aff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #bd91ff;
+}
+
+.hero-description {
+    color: #c5bdd0;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-btn {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #8d70ae;
+    padding: 13px 22px;
+    border-radius: 25px;
+}
+
+.hero-art {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #7652a4, #241733);
+    border: 1px solid #9c78c8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 80px #68439a55;
+    flex-shrink: 0;
+}
+
+.mic-circle {
+    font-size: 100px;
+    margin-bottom: 15px;
+}
+
+.hero-art p {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero-art span {
+    color: #d1b8f0;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+/* General sections */
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2, .about-section h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: #bcb1ca;
+}
+
+/* Categories */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    background: #20182e;
+    padding: 30px 25px;
+    border: 1px solid #38294c;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.category-card:hover, .episode-card:hover {
+    transform: translateY(-6px);
+    border-color: #a36be8;
+}
+
+.category-card span {
+    font-size: 35px;
+}
+
+.category-card h3 {
+    margin: 18px 0 10px;
+}
+
+.category-card p, .episode-info p {
+    color: #bcb1ca;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Episodes */
+
+.episodes {
+    background: #171222;
+}
+
+#searchInput {
+    display: block;
+    width: min(100%, 500px);
+    margin: 0 auto 25px;
+    padding: 15px;
+    background: #261d35;
+    border: 1px solid #57416e;
+    border-radius: 25px;
+    color: white;
+    outline: none;
+}
+
+#searchInput::placeholder {
+    color: #bcb1ca;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    background: #292039;
+    color: white;
+    border: 1px solid #59446f;
+    padding: 10px 20px;
+    border-radius: 22px;
+    cursor: pointer;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: #8d5fc5;
+}
+
+.episode-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.episode-card {
+    background: #241b33;
+    border: 1px solid #40304f;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.episode-cover {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.cover-one {
+    background: linear-gradient(135deg, #533477, #b17ad9);
+}
+
+.cover-two {
+    background: linear-gradient(135deg, #244b63, #7967b7);
+}
+
+.cover-three {
+    background: linear-gradient(135deg, #793b62, #d17c9e);
+}
+
+.cover-four {
+    background: linear-gradient(135deg, #305b61, #638f9b);
+}
+
+.episode-info {
+    padding: 22px;
+}
+
+.episode-info span {
+    color: #c49bff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.episode-info h3 {
+    margin: 12px 0;
+}
+
+.demo-label {
+    margin-top: 12px;
+    font-size: 12px !important;
+    color: #c49bff !important;
+}
+
+#noResults {
+    text-align: center;
+    color: #c49bff;
+    padding: 20px;
+}
+
+/* About */
+
+.about-section {
+    text-align: center;
+    padding: 85px 15%;
+    background: linear-gradient(120deg, #352348, #191326);
+}
+
+.about-section > p:last-child {
+    color: #d0c5dc;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #0b0911;
+}
+
+footer h2 {
+    color: #c49bff;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #a99eb7;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-art {
+        width: 250px;
+        height: 250px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .category-grid, .episode-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
+/* Podcast pages styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #172554;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #142d5e;
+}
+
+h2 {
+    color: #2563a6;
+    margin-bottom: 20px;
+}
+
+form, #episodesList > div,
+#pendingEpisodes > div {
+    background: white;
+    padding: 22px;
+    margin: 18px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccd5e5;
+    border-radius: 7px;
+}
+
+button {
+    background: #174b91;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d3268;
+}
+
+a {
+    color: #174b91;
+    margin-right: 18px;
+}
+
+audio, video {
+    max-width: 100%;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+}
+/* Final website design improvements */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    background: #142d5e;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b9d8ff;
+}
+
+nav button {
+    background: #ffffff;
+    color: #142d5e;
+    font-weight: bold;
+}
+
+form {
+    max-width: 650px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #2563a6;
+    border-color: #2563a6;
+}
+
+button {
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+#episodesList > div,
+#pendingEpisodes > div {
+    max-width: 750px;
+}
+/* Improve homepage headline visibility */
+
+h1, h2, h3 {
+    color: #173f75;
+}
+
+.hero h1,
+.hero h2,
+.hero p {
+    color: #ffffff;
+}
+
+.hero h1,
+.hero h2 {
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.35);
+}
+/* =================================
+   NOVEXA - TEXT VISIBILITY UPDATES
+   ================================= */
+
+/* Category Card Headings */
+.category-card h3 {
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+/* Category Card Descriptions */
+.category-card p {
+    color: #F1F3F8 !important;
+}
+
+
+/* =================================
+   EXPLORE PODCASTS SECTION
+   ================================= */
+
+/* Episode Titles */
+.episode-info h3 {
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+/* Episode Category Labels */
+.episode-info span {
+    color: #FFFFFF !important;
+    font-weight: 600;
+}
+
+/* Episode Descriptions */
+.episode-info p {
+    color: #F1F3F8 !important;
+}
+
+
+/* =================================
+   ABOUT NOVEXA SECTION
+   ================================= */
+
+/* About Section Heading */
+.about-section h2 {
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+/* About Section Description */
+.about-section p:not(.tagline) {
+    color: #F1F3F8 !important;
+    line-height: 1.8;
+}
+
+/* About Section Tagline */
+.about-section .tagline {
+    color: #D9A8FF;
+}

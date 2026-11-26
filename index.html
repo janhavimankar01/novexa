@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVEXA | JCOET Campus Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">🎙</span>
+            NOVEXA
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="episodes.html">Explore Podcasts</a>
+            <a href="upload.html">Upload Podcast</a>
+            <a href="login.html">Login / Signup</a>
+            <button id="logoutBtn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+        <a href="#episodes" class="nav-button">Explore Now</a>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="tagline">
+                    THE VOICE OF OUR CAMPUS
+                </p>
+
+                <h1>
+                    Every Voice Has
+                    <span>A Story.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover inspiring conversations,
+                    student experiences, campus memories
+                    and unforgettable moments of
+                    Jagdambha College of Engineering
+                    and Technology.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#episodes" class="primary-btn">
+                        Explore Podcasts →
+                    </a>
+
+                    <a href="#categories" class="secondary-btn">
+                        Discover Campus
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+                <div class="mic-circle">
+                    🎙️
+                </div>
+
+                <p>NOVEXA CAMPUS STORIES</p>
+                <span>Listen. Explore. Connect.</span>
+            </div>
+
+        </section>
+
+        <!-- Categories -->
+        <section class="section" id="categories">
+
+            <div class="section-heading">
+                <p class="tagline">EXPLORE OUR WORLD</p>
+                <h2>Something for Everyone</h2>
+                <p>Explore the different sides of JCOET.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+                    <span>🎓</span>
+                    <h3>Teacher Talks</h3>
+                    <p>Wisdom and experiences from our teachers.</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🎤</span>
+                    <h3>Student Stories</h3>
+                    <p>Ideas, achievements and student journeys.</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🎭</span>
+                    <h3>Cultural Events</h3>
+                    <p>Celebrations, performances and memories.</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🏫</span>
+                    <h3>Campus Life</h3>
+                    <p>Explore everyday life at our college.</p>
+                </div>
+
+                <div class="category-card">
+                    <span>💻</span>
+                    <h3>Tech World</h3>
+                    <p>Hackathons, workshops and innovation.</p>
+                </div>
+
+                <div class="category-card">
+                    <span>🏆</span>
+                    <h3>Achievements</h3>
+                    <p>Celebrating the success of our students.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Latest Episodes -->
+        <section class="section episodes" id="episodes">
+
+            <div class="section-heading">
+                <p class="tagline">LISTEN AND EXPLORE</p>
+                <h2>Latest Episodes</h2>
+                <p>Discover stories from our college community.</p>
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search podcasts..."
+                aria-label="Search podcasts"
+            >
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="teachers">Teachers</button>
+                <button class="filter-btn" data-filter="students">Students</button>
+                <button class="filter-btn" data-filter="culture">Culture</button>
+                <button class="filter-btn" data-filter="campus">Campus</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+                <button class="filter-btn" data-filter="achievements">Achievements</button>
+            </div>
+
+            <div class="episode-grid">
+
+                <article class="episode-card" data-category="teachers">
+                    <div class="episode-cover cover-one">🎙️</div>
+                    <div class="episode-info">
+                        <span>TEACHER TALKS</span>
+                        <h3>Conversations with Our Teachers</h3>
+                        <p>Discover the knowledge and experiences of our faculty.</p>
+                        <p class="demo-label">Sample episode – coming soon</p>
+                    </div>
+                </article>
+
+                <article class="episode-card" data-category="students">
+                    <div class="episode-cover cover-two">🎧</div>
+                    <div class="episode-info">
+                        <span>STUDENT STORIES</span>
+                        <h3>Life as a JCOET Student</h3>
+                        <p>Stories, dreams and experiences from students.</p>
+                        <p class="demo-label">Sample episode – coming soon</p>
+                    </div>
+                </article>
+
+                <article class="episode-card" data-category="culture">
+                    <div class="episode-cover cover-three">🎭</div>
+                    <div class="episode-info">
+                        <span>CULTURAL EVENTS</span>
+                        <h3>Celebrating Campus Culture</h3>
+                        <p>Relive the special moments of college events.</p>
+                        <p class="demo-label">Sample episode – coming soon</p>
+                    </div>
+                </article>
+
+                <article class="episode-card" data-category="campus">
+                    <div class="episode-cover cover-four">🏫</div>
+                    <div class="episode-info">
+                        <span>CAMPUS LIFE</span>
+                        <h3>A Tour of Our Campus</h3>
+                        <p>Explore the places and people that make JCOET special.</p>
+                        <p class="demo-label">Sample episode – coming soon</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noResults" hidden>No matching episodes found.</p>
+
+        </section>
+
+        <!-- About -->
+        <section class="about-section" id="about">
+            <p class="tagline">OUR COLLEGE, OUR STORIES</p>
+            <h2>More Than Just a Podcast.</h2>
+            <p>
+                NOVEXA is a digital platform
+                dedicated to showcasing the voices,
+                creativity, achievements and memories
+                of the JCOET college community.
+            </p>
+            <p>
+                An initiative of Jagdambha College
+                of Engineering and Technology.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>NOVEXA 🎙</h2>
+        <p>An initiative of Jagdambha College of Engineering and Technology (JCOET).</p>
+        <p>© 2026 NOVEXA. All Rights Reserved.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+    <script type="module" src="logout.js"></script>
+</body>
+</html>

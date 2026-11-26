@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Podcast | JCOET</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #080f25;
+            color: white;
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+        }
+
+        .brand {
+            text-align: center;
+            margin: 20px 0 30px;
+        }
+
+        .brand h1 {
+            color: white;
+            letter-spacing: 2px;
+            font-size: 30px;
+        }
+
+        .brand p {
+            color: #a9c7ff;
+        }
+
+        .upload-container {
+            max-width: 650px;
+            margin: auto;
+            background: linear-gradient(145deg, #17264a, #111a35);
+            border: 1px solid #34476f;
+            border-radius: 22px;
+            padding: 35px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+        }
+
+        .upload-container h2 {
+            text-align: center;
+            color: white;
+            font-size: 27px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #b5c5e2;
+            margin-bottom: 30px;
+        }
+
+       label {
+    display: block;
+    color: #142d5e;
+    font-weight: bold;
+    margin: 18px 0 9px;
+} 
+
+        input, textarea, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #142d5e;
+    font-size: 15px;
+}
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: 2px solid #69a8ff;
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: #64748b;
+        }
+
+        input[type="file"] {
+            border: 2px dashed #6487c5;
+            padding: 20px;
+            cursor: pointer;
+        }
+
+        .format-info {
+            color: #9fb4d8;
+            font-size: 13px;
+            margin-top: 9px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #397cf0, #7655e8);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        #uploadMessage {
+            text-align: center;
+            color: #a9d4ff;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            color: #9baecc;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .upload-container {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="brand">
+        <h1>🎙 JCOET PODCAST</h1>
+        <p>Voices of Our Campus | Stories That Matter</p>
+    </div>
+
+    <div class="upload-container">
+
+        <h2>Upload Your Podcast</h2>
+        <p class="subtitle">
+            Share your voice, ideas and campus stories with everyone!
+        </p>
+
+        <form id="uploadForm">
+
+            <label for="title">Podcast Title</label>
+            <input type="text" id="title"
+                placeholder="Enter your podcast title" required>
+
+            <label for="description">Podcast Description</label>
+            <textarea id="description"
+                placeholder="Tell us about your podcast..."
+                required></textarea>
+
+            <label for="category">Podcast Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Teachers">Teachers</option>
+                <option value="Students">Students</option>
+                <option value="Culture">Culture</option>
+                <option value="Campus">Campus</option>
+                <option value="Technology">Technology</option>
+                <option value="Achievements">Achievements</option>
+            </select>
+
+            <label for="mediaFile">
+                Choose Audio or Video Podcast
+            </label>
+
+            <input type="file" id="mediaFile"
+                accept="audio/*,video/*" required>
+
+            <p class="format-info">
+                Supported formats: MP3, WAV, MP4 and WebM
+            </p>
+
+            <button type="submit">
+                Upload Podcast →
+            </button>
+
+        </form>
+
+        <p id="uploadMessage"></p>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 JCOET Podcast | Made for Our Campus</p>
+    </div>
+
+    <script type="module" src="upload.js"></script>
+
+</body>
+</html>

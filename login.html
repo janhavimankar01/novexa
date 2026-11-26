@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JCOET Podcast | Login</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #080f25;
+            color: white;
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+        }
+
+        .brand {
+            text-align: center;
+            margin: 20px 0 35px;
+        }
+
+        .brand h1 {
+            color: white;
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        .brand p {
+            color: #a9c7ff;
+        }
+
+        .auth-container {
+            max-width: 950px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .auth-card {
+            background: linear-gradient(145deg, #17264a, #111a35);
+            border: 1px solid #34476f;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+        }
+
+        .auth-card h2 {
+            color: #ffffff;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #b5c5e2;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            color: #dce8ff;
+            margin: 16px 0 8px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 14px;
+            border: 1px solid #52658a;
+            border-radius: 10px;
+            background: #0c1730;
+            color: white;
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: 2px solid #69a8ff;
+        }
+
+        input::placeholder {
+            color: #8c9bb7;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #397cf0, #7655e8);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        #resendBtn {
+            background: transparent;
+            border: 1px solid #719cff;
+            color: #a9c7ff;
+            margin-top: 12px;
+        }
+
+        #message {
+            text-align: center;
+            color: #a9d4ff;
+            margin: 25px 0;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            color: #9baecc;
+            margin-top: 35px;
+        }
+
+        @media(max-width: 700px) {
+            .auth-container {
+                grid-template-columns: 1fr;
+            }
+
+            body {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="brand">
+        <h1>🎙 JCOET PODCAST</h1>
+        <p>Voices of Our Campus | Stories That Matter</p>
+    </div>
+
+    <div class="auth-container">
+
+        <div class="auth-card">
+            <h2>Create Account</h2>
+            <p class="subtitle">Join our campus podcast community.</p>
+
+            <form id="signupForm">
+                <label>Full Name</label>
+                <input type="text" id="fullName"
+                    placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="signupEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="signupPassword"
+                    placeholder="Create a password" required>
+
+                <button type="submit">Create Account →</button>
+            </form>
+        </div>
+
+        <div class="auth-card">
+            <h2>Welcome Back!</h2>
+            <p class="subtitle">Login to explore campus stories.</p>
+
+            <form id="loginForm">
+                <label>Email Address</label>
+                <input type="email" id="loginEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="loginPassword"
+                    placeholder="Enter your password" required>
+
+                <button type="submit">Login →</button>
+            </form>
+
+            <button type="button" id="resendBtn">
+                Resend Confirmation Email
+            </button>
+        </div>
+
+    </div>
+
+    <p id="message"></p>
+
+    <div class="footer">
+        <p>© 2026 JCOET Podcast | Made for Our Campus</p>
+    </div>
+
+    <script type="module" src="auth.js"></script>
+
+</body>
+</html>
